@@ -1,0 +1,408 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+  --preto: #111111;
+  --preto-claro: #1b1b1b;
+  --cinza: #777777;
+  --dourado: #c5a46d;
+  --dourado-claro: #dfc18f;
+  --bege: #e8dfd1;
+  --branco: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--preto);
+  color: var(--branco);
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: var(--dourado);
+}
+
+.header {
+  width: 100%;
+  min-height: 85px;
+  padding: 12px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--preto);
+  border-bottom: 1px solid #333;
+  position: relative;
+  z-index: 100;
+}
+
+.header .logo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.header .logo img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav a {
+  font-size: 12px;
+  font-weight: 600;
+  transition: color .2s;
+}
+
+.nav a:hover {
+  color: var(--dourado);
+}
+
+.nav-button {
+  border: 1px solid var(--dourado);
+  padding: 10px 20px;
+  color: var(--dourado);
+}
+
+.menu-toggle {
+  display: none;
+  color: var(--dourado);
+  background: transparent;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.button,
+.btn-agendar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--dourado);
+  color: #111111;
+  border: 2px solid var(--dourado);
+  padding: 14px 24px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-align: center;
+  cursor: pointer;
+  position: relative;
+  z-index: 2;
+  transition: background .2s, color .2s;
+}
+
+.button:hover,
+.btn-agendar:hover {
+  background: transparent;
+  color: var(--dourado);
+}
+
+.hero {
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  padding: 80px 10%;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.92), rgba(0,0,0,.35)),
+    url("https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1800&q=85")
+    center/cover no-repeat;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.subtitle {
+  color: var(--dourado);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 6vw, 76px);
+  line-height: 1.15;
+  margin: 20px 0;
+}
+
+.hero h1 span {
+  color: var(--dourado);
+}
+
+.hero p {
+  color: var(--bege);
+  max-width: 500px;
+  margin-bottom: 30px;
+}
+
+.section {
+  padding: 100px 10%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-heading h2,
+.about h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(30px, 4vw, 45px);
+  margin: 12px 0;
+}
+
+.section-heading p {
+  color: var(--cinza);
+}
+
+.about {
+  background: var(--preto-claro);
+}
+
+.about-content {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+.about-content p {
+  color: var(--bege);
+  margin: 15px 0;
+}
+
+.text-link {
+  display: inline-block;
+  margin-top: 25px;
+  color: var(--dourado);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.services {
+  background: var(--preto);
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  align-items: stretch;
+}
+
+.service-card {
+  min-width: 0;
+  background: var(--preto-claro);
+  border: 1px solid #38332b;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  text-align: left;
+}
+
+.service-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.service-card-content {
+  padding: 28px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1;
+}
+
+.service-card h3 {
+  color: var(--dourado);
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  color: var(--bege);
+  font-size: 13px;
+  margin-bottom: 25px;
+  flex: 1;
+}
+
+.agendamento-central {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: 80px;
+  margin-bottom: 30px;
+}
+
+.agendamento-central .btn-agendar {
+  min-width: 240px;
+  min-height: 55px;
+  padding: 16px 35px;
+}
+
+.disclaimer {
+  color: var(--cinza);
+  font-size: 11px;
+  text-align: center;
+  margin-top: 35px;
+}
+
+.contact {
+  background: var(--preto-claro);
+}
+
+.contact-grid {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 40px;
+  flex-wrap: wrap;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.contact-item {
+  flex: 1;
+  min-width: 250px;
+  padding: 25px 15px;
+  border: 1px solid #38332b;
+  text-align: center;
+}
+
+.contact-item span {
+  display: block;
+  color: var(--dourado);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.contact-item p {
+  color: var(--bege);
+  font-size: 13px;
+}
+
+.contact-item a {
+  display: inline-block;
+  color: var(--dourado);
+  font-size: 11px;
+  font-weight: 800;
+  margin-top: 15px;
+}
+
+footer {
+  padding: 40px 10%;
+  background: #090909;
+  text-align: center;
+}
+
+footer p {
+  color: var(--cinza);
+  font-size: 11px;
+  margin-top: 10px;
+}
+
+@media (max-width: 900px) {
+  .service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .header {
+    padding: 12px 6%;
+  }
+
+  .header .logo img {
+    width: 75px;
+    height: 75px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    background: var(--preto-claro);
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    border-bottom: 1px solid #38332b;
+  }
+
+  .nav.active {
+    display: flex;
+  }
+
+  .hero {
+    min-height: 550px;
+    padding: 70px 7%;
+  }
+
+  .section {
+    padding: 75px 7%;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card img {
+    height: 230px;
+  }
+
+  .service-card-content {
+    padding: 25px;
+  }
+
+  .section-heading {
+    margin-bottom: 35px;
+  }
+
+  .agendamento-central {
+    margin-top: 60px;
+  }
+}
